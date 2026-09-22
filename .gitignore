@@ -1,0 +1,36 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+.pytest_cache/
+.mypy_cache/
+coverage.xml
+htmlcov/
+
+frontend/node_modules/
+frontend/dist/
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+data/uploads/
+data/deliverables/
+data/audit/
+data/*.sqlite3
+data/*.part
+data/qdrant/
+data/sandbox_jobs/
+data/ocr/
+data/ocr_jobs/
+data/vision_jobs/
+tmp/pdfs/
+
+data/saved_results/
+pytest-of-satyam/
+
+# Local presentation build artifacts and dependencies
+presentation/.build/
+
+# Accidentally generated when npm is run from the repository root.
+/package-lock.json
